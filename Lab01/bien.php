@@ -1,5 +1,5 @@
 <?php
-$hoten ="Cu Chính";
+$hoten ="Chính";
 $tuoi =20;
 $diemTB=8.5;
 $danghoc=true;
